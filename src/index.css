@@ -1,0 +1,165 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  /* border: 1px solid red; */
+}
+
+html {
+  background-color: gray;
+  font-family: "Inter", sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  width: 900px;
+  height: 950px;
+  background-color: #282727;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+main h1 {
+  color: whitesmoke;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+main p {
+  width: 360px;
+  color: lightgray;
+  font-size: 16px;
+  text-align: center;
+}
+
+main .message {
+  width: 460px;
+  height: 60px;
+  background-color: #7b5ea7;
+  font-size: 24px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+main .message p {
+  color: white;
+  font-style: italic;
+}
+
+main .win-message {
+  background-color: #10a85b;
+}
+
+main .lose-message {
+  background-color: #d02b2b;
+}
+
+main .language-container {
+  margin: 20px 0;
+  width: 450px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+main .language {
+  position: relative;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  background-color: #298fc6;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+main .wrong-guess-emoji {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+main .word-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+main .word-letter {
+  width: 50px;
+  height: 50px;
+  color: whitesmoke;
+  font-size: 24px;
+  font-weight: 700;
+  background-color: #323233;
+  border-bottom: 1px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+main .correct-word {
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  align-self: flex-start;
+  margin-left: 170px;
+}
+
+main .alphabet-container {
+  margin: 20px 0;
+  width: 600px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+main .alphabet-button {
+  width: 50px;
+  height: 50px;
+  background-color: #fcbb29;
+  color: black;
+  font-size: 24px;
+  font-weight: 700;
+  border-radius: 10px;
+  border: 1px solid white;
+  cursor: pointer;
+}
+
+main .new-game-button {
+  width: 200px;
+  height: 40px;
+  padding: 2px 20px;
+  background-color: #11b4e5;
+  color: black;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 5px;
+  border: 1px solid white;
+  cursor: pointer;
+}
